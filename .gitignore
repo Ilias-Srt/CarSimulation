@@ -1,3 +1,5 @@
 /cmake-build-*/
 /idea/
 /Merkhilfe/
+export_ai_context.py
+ai_context.txt
